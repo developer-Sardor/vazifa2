@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container-wrap{
+    background-color: blue;
+    width: 100%;
+    height: 971px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: white;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 5px 10px;
+}
+thead{
+    background-color: aqua;
+}
+tbody{
+    background-color: aquamarine;
+}
+button{
+    color: white;
+    padding: 0px 5px;
+    margin-left: 8px;
+}

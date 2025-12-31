@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vazifa1</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container-wrap">
+        <div class="container">
+            <table id="table">
+                <thead>
+                    <tr>
+                        <th>work</th>
+                        <th>MON</th>
+                        <th>TUE</th>
+                        <th>WED</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Playing Football</td>
+                        <td><button type="submit" id="btn">.</button></td>
+                        <td><button type="submit" id="btn">.</button></td>
+                        <td><button type="submit" id="btn">.</button></td>
+                    </tr>
+                    <tr>
+                        <td>Goig to travel</td>
+                        <td><button type="submit" id="btn">.</button></td>
+                        <td><button type="submit" id="btn">.</button></td>
+                        <td><button type="submit" id="btn">.</button></td>
+                    </tr>
+                    <tr>
+                        <td>Having a rest</td>
+                        <td><button type="submit" id="btn">.</button></td>
+                        <td><button type="submit" id="btn">.</button></td>
+                        <td><button type="submit" id="btn">.</button></td>
+                    </tr>
+                    <tr>
+                        <td>Going to work</td>
+                        <td><button type="submit" id="btn">.</button></td>
+                        <td><button type="submit" id="btn">.</button></td>
+                        <td><button type="submit" id="btn">.</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+
+    <script>
+        let btn = document.getElementById("btn")
+
+        setTimeout(()=>{
+            btn.addEventListener("click", ()=>{
+                btn.textContent = "✔"
+            },3000)
+        })
+    </script>
+</body>
+</html>
